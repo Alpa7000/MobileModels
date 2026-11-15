@@ -293,17 +293,17 @@
 
 `ALT-AL10`: HUAWEI Mate X5
 
-**HUAWEI Mate XT 非凡大师 (`Greenlan`):**
+**HUAWEI Mate XT 非凡大师 (`Greenland`):**
 
 `GRL-AL10`: HUAWEI Mate XT 非凡大师
 
-**HUAWEI Mate X6 (`Icelan`):**
+**HUAWEI Mate X6 (`Iceland`):**
 
 `ICL-AL10`: HUAWEI Mate X6
 
 `ICL-AL20`: HUAWEI Mate X6 典藏版
 
-**HUAWEI Mate XTs 非凡大师 (`Greenlan`):**
+**HUAWEI Mate XTs 非凡大师 (`Greenland`):**
 
 `GRL-AL20`: HUAWEI Mate XTs 非凡大师
 
@@ -523,7 +523,7 @@
 
 `LMR-AL10`: HUAWEI Pura 80 Ultra
 
-**HUAWEI Pura 90 (`Klee`):**
+**HUAWEI Pura 90 (`Klee / MalenaN`):**
 
 `KEE-AL00`: HUAWEI Pura 90
 
@@ -853,7 +853,7 @@
 
 `PKN-AL00`: HUAWEI nova 16z
 
-**HUAWEI nova 16 SE (`Cangshan`):**
+**HUAWEI nova 16 SE (`Cangshan / Chenzhen`):**
 
 `CAS-AL50`: HUAWEI nova 16 SE
 
@@ -1189,7 +1189,7 @@
 
 `CHZ-AL00`: 华为畅享 90 Pro Max
 
-**华为畅享 100 / 华为畅享 100m:**
+**华为畅享 100 / 华为畅享 100m (`Jiaolong`):**
 
 `JAL-AL90`: 华为畅享 100 / 华为畅享 100m
 
@@ -1415,6 +1415,8 @@
 
 `BKY-W20` `BKY-W21`: HUAWEI MatePad Air 12 英寸 Wi-Fi 柔光版
 
+> 注：MatePad Air 12 英寸由于其后期批次更换了处理器，存在不同的产品型号；本汇总收录型号为认证型号，而非 SKU 型号。
+
 **HUAWEI MatePad Air (`Laurent`):**
 
 `LRT-W00`: HUAWEI MatePad Air 12 英寸 2025 Wi-Fi 版 (8GB+256GB)
@@ -1492,6 +1494,8 @@
 **HUAWEI MatePad 11.5 S (`Domingo`):**
 
 `DMG-W00`: HUAWEI MatePad 11.5 S 灵动款 Wi-Fi 版
+
+> 注：MatePad 11.5 S 由于其后期批次更换了处理器，存在不同的产品型号；本汇总收录型号为认证型号，而非 SKU 型号。
 
 **HUAWEI MatePad 11.5 S 2025 (`Salinger`):**
 
@@ -1909,7 +1913,7 @@
 
 `FLMH-32`: HUAWEI MateBook 14 酷睿 Ultra (32GB 内存)
 
-**HUAWEI MateBook 14 鸿蒙版:**
+**HUAWEI MateBook 14 鸿蒙版 (`Monet`):**
 
 `MNTXM-24A`: HUAWEI MateBook 14 鸿蒙版 (24GB 内存)
 
